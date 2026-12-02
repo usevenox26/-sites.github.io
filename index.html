@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Venox Sites | Seu negócio no ar</title>
+<meta name="description" content="Sites profissionais para pequenos negócios: rápidos, bonitos e com botão direto para o seu WhatsApp.">
+<style>
+:root{--bg:#0a0a0a;--panel:#151515;--gold:#f2b705;--white:#fff;--grey:#b9b9b9;--dim:#7a7a7a;--line:#2e2e2e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--white);font-family:"Helvetica Neue",Helvetica,Arial,"Liberation Sans",sans-serif;line-height:1.55;font-size:17px}
+a{color:inherit}
+.wrap{max-width:560px;margin:0 auto;padding:0 24px}
+.slashes{position:absolute;top:0;right:0;width:260px;height:36px;pointer-events:none}
+.slashes i{position:absolute;right:0;background:var(--gold);clip-path:polygon(8% 0,100% 0,92% 100%,0 100%)}
+.slashes i:nth-child(1){top:0;width:100%;height:10px}
+.slashes i:nth-child(2){top:18px;width:75%;height:5px;opacity:.6}
+.slashes i:nth-child(3){top:30px;width:50%;height:3px;opacity:.4}
+.spaced{letter-spacing:.2em;font-weight:700;font-size:.72rem;text-transform:uppercase}
+.gold{color:var(--gold)}
+h1,h2,h3{font-style:italic;font-weight:700;margin:0;line-height:1.08}
+.hero{position:relative;overflow:hidden;padding:96px 0 72px;text-align:center}
+.brand{font-style:italic;font-weight:700;font-size:3rem;letter-spacing:.14em;color:var(--gold);margin:0}
+.brand small{display:block;font-size:.75rem;letter-spacing:.5em;color:var(--white);margin-top:6px;font-style:normal}
+.brand-line{width:120px;height:1px;background:var(--gold);margin:16px auto 48px}
+.hero h1{font-size:clamp(2.1rem,9vw,3rem);margin-bottom:16px}
+.hero h1 em{color:var(--gold)}
+.sub{color:var(--grey);max-width:420px;margin:0 auto 28px}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:700;letter-spacing:.04em;padding:16px 20px;border-radius:6px;border:2px solid var(--gold);background:var(--gold);color:#0a0a0a}
+.btn.ghost{background:transparent;color:var(--gold)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.hero .btn{max-width:320px;margin:0 auto}
+section{padding:56px 0 8px}
+h2{font-size:1.9rem;margin:10px 0 8px}
+.bar{width:44px;height:2px;background:var(--gold);margin:12px 0 18px}
+.lead{color:var(--grey);margin:0 0 24px}
+.grid{display:grid;gap:12px}
+.mini{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px 20px}
+.mini b{display:block;color:var(--gold);margin-bottom:4px}
+.mini span{color:var(--grey);font-size:.95rem}
+.card{background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:24px;margin-bottom:20px;position:relative}
+.card.rec{border-width:2px}
+.tag{position:absolute;top:-11px;right:18px;background:var(--gold);color:#0a0a0a;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:3px 10px;border-radius:4px}
+.card h3{font-size:1.6rem;margin:6px 0 4px}
+.price{display:flex;align-items:baseline;gap:6px;margin:6px 0 16px}
+.price b{font-size:2.2rem;font-style:italic}
+.price span{color:var(--dim);font-size:.9rem}
+ul.feat{list-style:none;padding:0;margin:0 0 20px}
+ul.feat li{padding:9px 0 9px 24px;border-top:1px solid var(--line);position:relative;font-size:.95rem}
+ul.feat li::before{content:"";position:absolute;left:2px;top:1.05em;width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+.note{color:var(--dim);font-size:.85rem;margin:0 0 8px}
+ol.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+ol.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;margin-bottom:18px}
+ol.steps li::before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#0a0a0a;font-weight:700;display:grid;place-items:center}
+details{border-top:1px solid var(--line);padding:14px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{color:var(--grey);margin:10px 0 0;font-size:.95rem}
+.cta{text-align:center;background:var(--panel);border:1px solid var(--gold);border-radius:8px;padding:32px 24px;margin-top:56px}
+.cta h2{margin-top:0}
+footer{margin:56px 0 0;padding:24px 0 36px;border-top:1px solid var(--gold);display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--dim);font-size:.8rem}
+footer .brand-s{font-style:italic;font-weight:700;letter-spacing:.2em;color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="slashes" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <p class="brand">VENOX<small>SITES</small></p>
+    <div class="brand-line"></div>
+    <h1>Seu negócio no ar.<br><em>Com site profissional.</em></h1>
+    <p class="sub">Sites rápidos, bonitos e feitos para o celular, com botão direto para o seu WhatsApp.</p>
+    <!-- TROQUE 5522999079278 pelo seu WhatsApp (DDI+DDD+número, sem espaços) -->
+    <a class="btn" href="https://wa.me/5522999079278?text=Oi!%20Quero%20um%20site%20para%20o%20meu%20neg%C3%B3cio" target="_blank" rel="noopener noreferrer">Pedir meu site</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section>
+  <p class="spaced gold">Por que ter um site</p>
+  <h2>Mais confiança, mais clientes</h2>
+  <div class="bar"></div>
+  <div class="grid">
+    <div class="mini"><b>Passa confiança</b><span>Quem procura o seu negócio encontra um endereço profissional, e não só uma rede social.</span></div>
+    <div class="mini"><b>Funciona no celular</b><span>A maioria das pessoas acessa pelo celular, então o site é pensado primeiro para ele.</span></div>
+    <div class="mini"><b>Pedido direto no WhatsApp</b><span>O cliente toca no botão e já fala com você.</span></div>
+    <div class="mini"><b>Sempre no ar</b><span>O seu site fica disponível 24 horas, mesmo quando você não está.</span></div>
+  </div>
+</section>
+
+<section id="planos">
+  <p class="spaced gold">Planos</p>
+  <h2>Escolha o seu</h2>
+  <div class="bar"></div>
+  <p class="lead">Pagamento único. Sem mensalidade pelo site.</p>
+
+  <!-- TROQUE os preços como quiser -->
+  <article class="card">
+    <p class="spaced gold">Básico</p>
+    <h3>Site de 1 página</h3>
+    <div class="price"><b>R$ 150</b><span>pagamento único</span></div>
+    <ul class="feat">
+      <li>1 página com o essencial do negócio</li>
+      <li>Botão para o seu WhatsApp</li>
+      <li>Link para o seu Instagram</li>
+      <li>Hospedagem gratuita</li>
+    </ul>
+    <a class="btn ghost" href="https://wa.me/5522999079278?text=Oi!%20Quero%20o%20plano%20B%C3%A1sico" target="_blank" rel="noopener noreferrer">Quero o Básico</a>
+  </article>
+
+  <article class="card rec">
+    <span class="tag">Recomendado</span>
+    <p class="spaced gold">Completo</p>
+    <h3>Site com mais seções</h3>
+    <div class="price"><b>R$ 250</b><span>pagamento único</span></div>
+    <ul class="feat">
+      <li>Tudo do plano Básico</li>
+      <li>Serviços, sobre e galeria de fotos</li>
+      <li>Endereço e mapa</li>
+      <li>1 rodada de ajustes</li>
+    </ul>
+    <a class="btn" href="https://wa.me/5522999079278?text=Oi!%20Quero%20o%20plano%20Completo" target="_blank" rel="noopener noreferrer">Quero o Completo</a>
+  </article>
+
+  <article class="card">
+    <p class="spaced gold">Premium</p>
+    <h3>Com domínio próprio</h3>
+    <div class="price"><b>R$ 400</b><span>pagamento único</span></div>
+    <ul class="feat">
+      <li>Tudo do plano Completo</li>
+      <li>Endereço próprio, como seunegocio.com.br</li>
+      <li>Ajustes e suporte por 30 dias</li>
+    </ul>
+    <a class="btn ghost" href="https://wa.me/5522999079278?text=Oi!%20Quero%20o%20plano%20Premium" target="_blank" rel="noopener noreferrer">Quero o Premium</a>
+  </article>
+  <p class="note">O registro do domínio próprio tem uma taxa anual cobrada pelo órgão de registro, e ela não está incluída no preço.</p>
+</section>
+
+<section>
+  <p class="spaced gold">Simples</p>
+  <h2>Como funciona</h2>
+  <div class="bar"></div>
+  <ol class="steps">
+    <li><span>Você chama no WhatsApp e conta sobre o seu negócio.</span></li>
+    <li><span>Você envia logo, fotos e textos. Se não tiver, a gente ajuda.</span></li>
+    <li><span>Mostramos o site para você aprovar e pedir ajustes.</span></li>
+    <li><span>Site aprovado, site no ar.</span></li>
+  </ol>
+</section>
+
+<section>
+  <p class="spaced gold">Exemplo real</p>
+  <h2>Veja um site feito pela Venox</h2>
+  <div class="bar"></div>
+  <p class="lead">Este é o site da nossa própria marca, aberto e funcionando. Toque e veja como fica no seu celular.</p>
+  <a class="btn ghost" href="https://usevenox26.github.io/" target="_blank" rel="noopener noreferrer">Abrir o site de exemplo</a>
+</section>
+
+<section>
+  <p class="spaced gold">Dúvidas</p>
+  <h2>Perguntas frequentes</h2>
+  <div class="bar"></div>
+  <details><summary>Preciso ter logo?</summary><p>Não é obrigatório. Se você já tem, a gente usa. Se não tem, conversamos sobre uma opção simples.</p></details>
+  <details><summary>Quanto tempo leva?</summary><p>O prazo é combinado no pedido, conforme o plano e o material que você enviar.</p></details>
+  <details><summary>Posso pedir mudanças depois?</summary><p>Sim. O plano Completo inclui 1 rodada de ajustes, e o Premium tem suporte por 30 dias. Mudanças extras podem ser combinadas à parte.</p></details>
+  <details><summary>Preciso pagar hospedagem?</summary><p>Nos planos Básico e Completo a hospedagem é gratuita. No Premium, só o registro anual do domínio é cobrado à parte.</p></details>
+  <details><summary>Como é o pagamento?</summary><p>Combinamos pelo WhatsApp antes de começar, e você aprova o site antes da entrega final.</p></details>
+</section>
+
+<div class="cta">
+  <h2>Pronto para ter o seu site?</h2>
+  <p class="lead">Chame no WhatsApp e conte sobre o seu negócio.</p>
+  <a class="btn" href="https://wa.me/5522999079278?text=Oi!%20Quero%20um%20site%20para%20o%20meu%20neg%C3%B3cio" target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
+</div>
+
+</main>
+
+<div class="wrap">
+  <footer>
+    <span class="brand-s">VENOX</span>
+    <span>© 2026 Venox. Todos os direitos reservados.</span>
+  </footer>
+</div>
+
+</body>
+</html>
